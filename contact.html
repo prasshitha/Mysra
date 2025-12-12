@@ -1,0 +1,65 @@
+<html>
+    <head>
+       
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"/>
+       <link rel="stylesheet" href="contact.css">
+
+         <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    </head>
+    <body>
+        <div class="navbar">
+    <h1>Mysra</h1>
+    <div class="navbar-links">
+    <p class="navbar-link"><a href="home.html">Home</a></p>
+     <p class="navbar-link"><a href="collection.html">Collection</a></p>
+      <p class="navbar-link"><a href="contact.html">Contact</a></p>
+    </div>
+
+  <div class="navbar-menu-tottler" onclick="showSideNav()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+   </div>
+            <!--side navbar-->
+  <div class="side-navbar">
+   <p style="text-align: right; cursor: pointer;" onclick="closeSideNav()">
+    <i class="fa-solid fa-xmark"></i>
+   </p>
+    <div class="side-nav">
+       <p class="side-navbar-link"><a href="home.html">Home</a></p>
+     <p class="side-navbar-link"><a href="collection.html">Collection</a></p>
+      <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+    </div>
+    </div>
+     <!--contact form-->
+
+     <div class="contact">
+        <form action="" class="contact-form">
+            <h2>Contact US</h2>
+            <label for="name">Name:</label>
+            <input type="text">
+            <label for="email">Email:</label>
+            <input type="email">
+            <label for="message">Message:</label>
+            <textarea name="textarea" id=""></textarea>
+            <button>Submit</button>
+        </form>
+     </div>
+      <div class="footer">
+     <h2>Mysra</h2>
+     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae, quia?</p>
+     <p><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-twitter"></i></p>
+     <p>@2025Mysra.com</p>
+    </div>
+    <script src="home.js"></script>
+    </body>
+</html>
